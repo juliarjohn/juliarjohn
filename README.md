@@ -1,48 +1,55 @@
-# Hi, I'm Julia John 👋
+# Hi, I'm Julia! 👋
 
-Computer Science student at Rutgers University–New Brunswick interested in data science, machine learning, and building practical software with real-world data.
+I'm a Computer Science student at Rutgers University–New Brunswick with minors in Data Science and Psychology.
 
----
+I'm interested in how technology and human behavior intersect. I enjoy working with data, understanding why things work the way they do, and building applications that people would actually find useful.
 
-## Projects
+My interests include applied AI, machine learning, natural language processing, and data science.
 
-- **Spotify Focus Music Predictor**
+## Featured Projects
 
-  Python | Pandas | NumPy | Scikit-learn | Streamlit 
+### [focus.fm — Spotify Focus Music Predictor](https://github.com/juliarjohn/spotify-focus-music-predictor)
 
-  Built a machine learning model to classify focus-friendly music using audio features from 114,000+ Spotify tracks. Developed and deployed an interactive Streamlit application that generates predictions from user input.
+This project combines my interests in music, psychology, and data science. I wanted to see whether audio characteristics could help students find study music while accounting for differences in listening preferences.
 
-  Repository: [https://github.com/juliarjohn/spotify-focus-music-predictor](https://github.com/juliarjohn/spotify-focus-music-predictor)
+What started as a personal machine learning project has since grown to include:
 
-  Live Demo: [https://spotify-focus-music-predictor.streamlit.app/](https://spotify-focus-music-predictor.streamlit.app/)
+- An ETL pipeline processing 114,000 records into 89,740 unique tracks across 114 genres
+- A cloud-hosted PostgreSQL database with six relational tables
+- Comparative machine learning experiments examining feature selection and model performance
+- An interactive application for music discovery and track analysis
 
-- **Student Scheduling System**
+One of my biggest takeaways from this project was the importance of understanding what a model's accuracy actually tells us, especially when the labels are based on assumptions we make ourselves.
 
-  Java | Data Structures
+**Tools:** Python, PostgreSQL, SQLAlchemy, pandas, scikit-learn, Streamlit, Neon
 
-  Implemented a hybrid data structure using arrays and linked lists to efficiently manage course scheduling operations (add/drop/search).
-  
-  Repository: https://github.com/juliarjohn/student-scheduling-system
+[Try focus.fm](https://spotify-focus-music-predictor.streamlit.app/)
 
----
+### [Agent Island — Multi-Agent AI Simulation](https://github.com/turanyavarri/agent-island)
+
+A collaborative project developed through Rutgers IEEE that examines how personality, memory, and access to information affect the behavior of autonomous AI agents in a social setting.
+
+Our work incorporates psychologically informed agent profiles, retrieval-augmented generation, episodic memory, and experiments measuring personality consistency.
+
+I enjoyed bringing concepts from psychology into the design and evaluation of AI agents.
+
+**Tools & Concepts:** Python, Streamlit, LLMs, NLP, RAG, Multi-Agent Systems
 
 ## Technical Skills
 
-**Languages:**
-Java, Python, SQL, MIPS
+- **Languages:** Python, SQL, Java
+- **Data Science & Machine Learning:** pandas, NumPy, scikit-learn, Matplotlib
+- **Database Technologies:** PostgreSQL, SQLAlchemy
+- **Development & Visualization:** Git, Jupyter, Streamlit
 
-**Libraries:**
-Pandas, NumPy, Matplotlib, Sckikit-learn
+## What I'm Up To
 
-**Tools:**
-Git, GitHub, Jupyter Notebook, Eclipse, Excel
+- Technical Research Fellow — Douglass Project REVEAL
+- IBM SkillsBuild Ambassador
+- Rutgers IEEE ML/AI/NLP Project Cohort
 
-**Concepts:**
-Data Structures, Object-Oriented Programming, Algorithms, Machine Learning, Relational Databases
+I'm currently seeking Summer 2027 internship opportunities in AI, machine learning, and data science.
 
----
+## Let's Connect
 
-## Contact
-
-  LinkedIn: https://linkedin.com/in/juliarjohn31  
-  Email: juliarjohn31@gmail.com
+[LinkedIn](https://www.linkedin.com/in/juliarjohn31/) | [Email](mailto:julia.john@rutgers.edu)
