@@ -27,13 +27,24 @@ One of my biggest takeaways from this project was the importance of understandin
 
 ### [Agent Island — Multi-Agent AI Simulation](https://github.com/turanyavarri/agent-island)
 
-A collaborative project developed through Rutgers IEEE that examines how personality, memory, and access to information affect the behavior of autonomous AI agents in a social setting.
+A collaborative project developed through Rutgers IEEE that examines how personality, memory, and access to information affect the behavior of autonomous AI agents in a social strategy game alongside a hidden human player.
 
-Our work incorporates psychologically informed agent profiles, retrieval-augmented generation, episodic memory, and experiments measuring personality consistency.
+I co-originated the game concept and led its design, combining my interests in psychology, artificial intelligence, and social behavior.
 
-I enjoyed bringing concepts from psychology into the design and evaluation of AI agents.
+My contributions include:
 
-**Tools & Concepts:** Python, Streamlit, LLMs, NLP, RAG, Multi-Agent Systems
+- Game design, including rules, phases, voting systems, and social mechanics
+- An LLM-powered game host with episodic RAG and code-validated evidence citations
+- Seven psychological agent profiles with information-scoped memory, voting, and human-detection mechanisms
+- Experimental evaluation of personality consistency and retrieval grounding
+- Information-leak auditing, human playtesting, and authoring 190+ of the project's 426 automated tests
+- Development and deployment of a public interactive preview with simulated gameplay and recorded AI-generated games
+
+One of my favorite parts of this project was seeing how changes to personality profiles and memory systems influenced the agents' decisions, relationships, and behavior throughout the game.
+
+**Tools & Concepts:** Python, Streamlit, LLMs, NLP, RAG, Multi-Agent Systems, Machine Learning, Automated Testing
+
+[Try Agent Island — Interactive Preview](https://agent-island.streamlit.app/) (No API key required)
 
 ## Technical Skills
 
@@ -46,7 +57,7 @@ I enjoyed bringing concepts from psychology into the design and evaluation of AI
 
 - Technical Research Fellow — Douglass Project REVEAL
 - IBM SkillsBuild Ambassador
-- Rutgers IEEE ML/AI/NLP Project Cohort
+- Rutgers IEEE ML/AI Fellow
 
 I'm currently seeking Summer 2027 internship opportunities in AI, machine learning, and data science.
 
