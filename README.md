@@ -10,29 +10,6 @@ I'm interested in how technology and human behavior intersect. I enjoy working w
 
 ## Things I've been building
 
-### 🎧 focus.fm: Spotify Focus Music Predictor
-
-<p align="center"><img src="assets/focusfm-banner.svg" alt="focus.fm: Find your frequency." width="640"></p>
-
-*Independent project · Music meets data science*
-
-An end-to-end exploration of music, psychology, data engineering and machine learning.
-
-[Repository](https://github.com/juliarjohn/spotify-focus-music-predictor) · [Live demo](https://spotify-focus-music-predictor.streamlit.app/)
-
-<img src="assets/focusfm-stats.svg" alt="focus.fm: 89,740 unique tracks, 6 relational tables, 4 trained models" width="100%">
-
-- An ETL pipeline processing 114,000 records into 89,740 unique tracks across 114 genres
-- A cloud-hosted PostgreSQL database with six relational tables
-- Comparative machine learning experiments examining feature selection and model performance
-- An interactive application for music discovery and track analysis
-
-> **My biggest takeaway:** understanding what a model's accuracy actually tells us is especially important when the labels are based on assumptions we make ourselves.
-
-![Python](https://img.shields.io/badge/Python-59674F?style=flat-square&labelColor=59674F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-59674F?style=flat-square&labelColor=59674F) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-59674F?style=flat-square&labelColor=59674F) ![pandas](https://img.shields.io/badge/pandas-59674F?style=flat-square&labelColor=59674F) ![scikit-learn](https://img.shields.io/badge/scikit--learn-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F) ![Neon](https://img.shields.io/badge/Neon-59674F?style=flat-square&labelColor=59674F)
-
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
-
 ### 🌴 Agent Island: Multi-Agent AI Simulation
 
 <p align="center"><img src="assets/agent-island-banner.png" alt="Agent Island welcome screen: a pixel-art sunset with a palm tree over a teal sea" width="640"></p>
@@ -54,9 +31,32 @@ I co-originated the game concept and led its design, combining my interests in p
 - Information-leak auditing, human playtesting, and authoring 190+ automated tests
 - Development and deployment of a public interactive preview with simulated gameplay and recorded AI-generated games
 
-> **One of my favorite parts:** seeing how changes to personality profiles and memory systems influenced the agents' decisions, relationships, and behavior throughout the game.
+> **One of my favorite parts:** Getting to bring together two things I'm genuinely fascinated by: psychology and artificial intelligence. I loved exploring how the same situation could lead to completely different decisions depending on an agent's personality, motivations, relationships, and what it knew about the world around it.
 
 ![Python](https://img.shields.io/badge/Python-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Streamlit](https://img.shields.io/badge/Streamlit-8C5E5B?style=flat-square&labelColor=8C5E5B) ![LLMs](https://img.shields.io/badge/LLMs-8C5E5B?style=flat-square&labelColor=8C5E5B) ![NLP](https://img.shields.io/badge/NLP-8C5E5B?style=flat-square&labelColor=8C5E5B) ![RAG](https://img.shields.io/badge/RAG-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Multi-agent systems](https://img.shields.io/badge/Multi--agent%20systems-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Machine learning](https://img.shields.io/badge/Machine%20learning-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Automated testing](https://img.shields.io/badge/Automated%20testing-8C5E5B?style=flat-square&labelColor=8C5E5B)
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+### 🎧 focus.fm: Spotify Focus Music Predictor
+
+<p align="center"><img src="assets/focusfm-banner.svg" alt="focus.fm: Find your frequency." width="640"></p>
+
+*Independent project · Music meets data science*
+
+An end-to-end exploration of music, psychology, data engineering and machine learning.
+
+[Repository](https://github.com/juliarjohn/spotify-focus-music-predictor) · [Live demo](https://spotify-focus-music-predictor.streamlit.app/)
+
+<img src="assets/focusfm-stats.svg" alt="focus.fm: 89,740 unique tracks, 6 relational tables, 4 trained models" width="100%">
+
+- An ETL pipeline processing 114,000 records into 89,740 unique tracks across 114 genres
+- A cloud-hosted PostgreSQL database with six relational tables
+- Comparative machine learning experiments examining feature selection and model performance
+- An interactive application for music discovery and track analysis
+
+> **My biggest takeaway:** understanding what a model's accuracy actually tells us is especially important when the labels are based on assumptions we make ourselves.
+
+![Python](https://img.shields.io/badge/Python-59674F?style=flat-square&labelColor=59674F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-59674F?style=flat-square&labelColor=59674F) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-59674F?style=flat-square&labelColor=59674F) ![pandas](https://img.shields.io/badge/pandas-59674F?style=flat-square&labelColor=59674F) ![scikit-learn](https://img.shields.io/badge/scikit--learn-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F) ![Neon](https://img.shields.io/badge/Neon-59674F?style=flat-square&labelColor=59674F)
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
