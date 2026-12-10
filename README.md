@@ -12,7 +12,7 @@ I'm interested in how technology and human behavior intersect. I enjoy working w
 
 ### 🎧 focus.fm: Spotify Focus Music Predictor
 
-<img src="assets/focusfm-banner.svg" alt="focus.fm: Find your frequency." width="100%">
+<p align="center"><img src="assets/focusfm-banner.svg" alt="focus.fm: Find your frequency." width="640"></p>
 
 *Independent project · Music meets data science*
 
@@ -31,9 +31,11 @@ An end-to-end exploration of music, psychology, data engineering and machine lea
 
 ![Python](https://img.shields.io/badge/Python-59674F?style=flat-square&labelColor=59674F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-59674F?style=flat-square&labelColor=59674F) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-59674F?style=flat-square&labelColor=59674F) ![pandas](https://img.shields.io/badge/pandas-59674F?style=flat-square&labelColor=59674F) ![scikit-learn](https://img.shields.io/badge/scikit--learn-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F) ![Neon](https://img.shields.io/badge/Neon-59674F?style=flat-square&labelColor=59674F)
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
 ### 🌴 Agent Island: Multi-Agent AI Simulation
 
-<p align="center"><img src="assets/agent-island-banner.png" alt="Agent Island welcome screen: a pixel-art sunset with a palm tree over a teal sea" width="560"></p>
+<p align="center"><img src="assets/agent-island-banner.png" alt="Agent Island welcome screen: a pixel-art sunset with a palm tree over a teal sea" width="640"></p>
 
 *Collaborative project · Rutgers IEEE*
 
@@ -64,6 +66,8 @@ I co-originated the game concept and led its design, combining my interests in p
 
 **Data science & AI**<br>![pandas](https://img.shields.io/badge/pandas-8C5E5B?style=flat-square&labelColor=8C5E5B) ![NumPy](https://img.shields.io/badge/NumPy-8C5E5B?style=flat-square&labelColor=8C5E5B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-8C5E5B?style=flat-square&labelColor=8C5E5B)
 
+**AI & NLP**<br>![LLMs](https://img.shields.io/badge/LLMs-6B6258?style=flat-square&labelColor=6B6258) ![RAG](https://img.shields.io/badge/RAG-6B6258?style=flat-square&labelColor=6B6258) ![NLP](https://img.shields.io/badge/NLP-6B6258?style=flat-square&labelColor=6B6258) ![Multi-agent systems](https://img.shields.io/badge/Multi--agent%20systems-6B6258?style=flat-square&labelColor=6B6258)
+
 **Databases**<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6B6258?style=flat-square&labelColor=6B6258) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-6B6258?style=flat-square&labelColor=6B6258)
 
 **Development**<br>![Git](https://img.shields.io/badge/Git-59674F?style=flat-square&labelColor=59674F) ![Jupyter](https://img.shields.io/badge/Jupyter-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F)
@@ -72,9 +76,9 @@ I co-originated the game concept and led its design, combining my interests in p
 
 ## What I'm up to
 
-| Research | Ambassador | Fellowship |
-| :-- | :-- | :-- |
-| **Douglass Project REVEAL**<br>Technical Research Fellow | **IBM SkillsBuild**<br>Student Ambassador | **Rutgers IEEE**<br>ML/AI Fellow |
+- **Technical Research Fellow**, Douglass Project REVEAL
+- **Student Ambassador**, IBM SkillsBuild
+- **ML/AI Fellow**, Rutgers IEEE
 
 Currently seeking **Summer 2027 internships** in AI, machine learning, and data science.
 
@@ -82,4 +86,4 @@ Currently seeking **Summer 2027 internships** in AI, machine learning, and data 
 
 ## Let's connect
 
-[LinkedIn](https://linkedin.com/in/juliarjohn31) · [julia.john@rutgers.edu](mailto:julia.john@rutgers.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-59674F?style=flat-square&labelColor=59674F)](https://linkedin.com/in/juliarjohn31) [![julia.john@rutgers.edu](https://img.shields.io/badge/julia.john@rutgers.edu-8C5E5B?style=flat-square&labelColor=8C5E5B)](mailto:julia.john@rutgers.edu)
