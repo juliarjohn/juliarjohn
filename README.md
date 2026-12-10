@@ -82,4 +82,4 @@ Currently seeking **Summer 2027 internships** in AI, machine learning, and data 
 
 ## Let's connect
 
-[LinkedIn](https://linkedin.com/in/juliarjohn31) · [Email](mailto:julia.john@rutgers.edu)
+[LinkedIn](https://linkedin.com/in/juliarjohn31) · [julia.john@rutgers.edu](mailto:julia.john@rutgers.edu)
