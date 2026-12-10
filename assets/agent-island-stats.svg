@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" role="img" aria-label="Agent Island: 7 agent profiles, 190+ tests I authored, 433 project tests">
+<title>Agent Island: 7 agent profiles, 190+ tests I authored, 433 project tests</title>
+<rect x="1.0" y="2" width="318.0" height="96" rx="10" fill="#F4E3E1" stroke="#E0C3C0" stroke-width="2"/>
+<text x="160.0" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3D3935">7</text>
+<text x="160.0" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#59674F">AGENT PROFILES</text>
+<rect x="341.0" y="2" width="318.0" height="96" rx="10" fill="#F4E3E1" stroke="#E0C3C0" stroke-width="2"/>
+<text x="500.0" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3D3935">190+</text>
+<text x="500.0" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#59674F">TESTS I AUTHORED</text>
+<rect x="681.0" y="2" width="318.0" height="96" rx="10" fill="#F4E3E1" stroke="#E0C3C0" stroke-width="2"/>
+<text x="840.0" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3D3935">433</text>
+<text x="840.0" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#59674F">PROJECT TESTS</text>
+</svg>

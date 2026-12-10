@@ -1,43 +1,49 @@
-<p align="center"><img src="assets/profile-banner.svg" alt="Julia John — exploring technology, data and human behavior" width="100%"></p>
+<p align="center"><img src="assets/profile-banner.svg" alt="Julia John: exploring technology, data and human behavior" width="100%"></p>
 
-## Hi, I'm Julia! 👋
+<p align="center"><sub><b>APPLIED AI &nbsp;·&nbsp; MACHINE LEARNING &nbsp;·&nbsp; NLP &nbsp;·&nbsp; DATA SCIENCE</b></sub></p>
 
 I'm a Computer Science student at Rutgers University–New Brunswick with minors in Data Science and Psychology.
 
 I'm interested in how technology and human behavior intersect. I enjoy working with data, understanding why things work the way they do, and building applications that people would actually find useful.
 
-My interests include applied AI, machine learning, natural language processing, and data science.
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## Things I've been building
 
-### 🎧 [focus.fm — Spotify Focus Music Predictor](https://github.com/juliarjohn/spotify-focus-music-predictor)
+### 🎧 focus.fm: Spotify Focus Music Predictor
 
-*Find your frequency.*
+<img src="assets/focusfm-banner.svg" alt="focus.fm: Find your frequency." width="100%">
 
-This project combines my interests in music, psychology, and data science. I wanted to see whether audio characteristics could help students find study music while accounting for differences in listening preferences.
+*Independent project · Music meets data science*
 
-What started as a personal machine learning project has since grown to include:
+An end-to-end exploration of music, psychology, data engineering and machine learning.
+
+[Repository](https://github.com/juliarjohn/spotify-focus-music-predictor) · [Live demo](https://spotify-focus-music-predictor.streamlit.app/)
+
+<img src="assets/focusfm-stats.svg" alt="focus.fm: 89,740 unique tracks, 6 relational tables, 4 trained models" width="100%">
 
 - An ETL pipeline processing 114,000 records into 89,740 unique tracks across 114 genres
 - A cloud-hosted PostgreSQL database with six relational tables
 - Comparative machine learning experiments examining feature selection and model performance
 - An interactive application for music discovery and track analysis
 
-**One of my biggest takeaways:** understanding what a model's accuracy actually tells us is especially important when the labels are based on assumptions we make ourselves.
+> **My biggest takeaway:** understanding what a model's accuracy actually tells us is especially important when the labels are based on assumptions we make ourselves.
 
-**Tools:** Python, PostgreSQL, SQLAlchemy, pandas, scikit-learn, Streamlit, Neon
+![Python](https://img.shields.io/badge/Python-59674F?style=flat-square&labelColor=59674F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-59674F?style=flat-square&labelColor=59674F) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-59674F?style=flat-square&labelColor=59674F) ![pandas](https://img.shields.io/badge/pandas-59674F?style=flat-square&labelColor=59674F) ![scikit-learn](https://img.shields.io/badge/scikit--learn-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F) ![Neon](https://img.shields.io/badge/Neon-59674F?style=flat-square&labelColor=59674F)
 
-[Explore the repository](https://github.com/juliarjohn/spotify-focus-music-predictor)
+### 🌴 Agent Island: Multi-Agent AI Simulation
 
-### 🌴 [Agent Island — Multi-Agent AI Simulation](https://github.com/turanyavarri/agent-island)
+<p align="center"><img src="assets/agent-island-banner.png" alt="Agent Island welcome screen: a pixel-art sunset with a palm tree over a teal sea" width="560"></p>
 
-*Seven AI contestants. One human. Can you fool them all?*
+*Collaborative project · Rutgers IEEE*
 
-A collaborative project developed through Rutgers IEEE that examines how personality, memory, and access to information affect the behavior of autonomous AI agents in a social strategy game alongside a hidden human player.
+Exploring how personality, memory and access to information shape autonomous AI behavior in a social strategy game alongside a hidden human player.
 
-I co-originated the game concept and led its design, combining my interests in psychology, artificial intelligence, and social behavior.
+[Repository](https://github.com/turanyavarri/agent-island) · [Interactive preview](https://agent-island.streamlit.app)
 
-My contributions include:
+<img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 190+ tests I authored, 433 project tests" width="100%">
+
+I co-originated the game concept and led its design, combining my interests in psychology, artificial intelligence, and social behavior. My contributions include:
 
 - Game design, including rules, phases, voting systems, and social mechanics
 - An LLM-powered game host with episodic RAG and code-validated evidence citations
@@ -46,28 +52,33 @@ My contributions include:
 - Information-leak auditing, human playtesting, and authoring 190+ automated tests
 - Development and deployment of a public interactive preview with simulated gameplay and recorded AI-generated games
 
-**One of my favorite parts:** seeing how changes to personality profiles and memory systems influenced the agents' decisions, relationships, and behavior throughout the game.
+> **One of my favorite parts:** seeing how changes to personality profiles and memory systems influenced the agents' decisions, relationships, and behavior throughout the game.
 
-**Tools & concepts:** Python, Streamlit, LLMs, NLP, RAG, multi-agent systems, machine learning, automated testing
+![Python](https://img.shields.io/badge/Python-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Streamlit](https://img.shields.io/badge/Streamlit-8C5E5B?style=flat-square&labelColor=8C5E5B) ![LLMs](https://img.shields.io/badge/LLMs-8C5E5B?style=flat-square&labelColor=8C5E5B) ![NLP](https://img.shields.io/badge/NLP-8C5E5B?style=flat-square&labelColor=8C5E5B) ![RAG](https://img.shields.io/badge/RAG-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Multi-agent systems](https://img.shields.io/badge/Multi--agent%20systems-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Machine learning](https://img.shields.io/badge/Machine%20learning-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Automated testing](https://img.shields.io/badge/Automated%20testing-8C5E5B?style=flat-square&labelColor=8C5E5B)
 
-[Explore the repository](https://github.com/turanyavarri/agent-island)
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## My technical toolkit
 
-| Area | Tools |
-| --- | --- |
-| Languages | Python · SQL · Java |
-| Data science & machine learning | pandas · NumPy · scikit-learn · Matplotlib |
-| Databases | PostgreSQL · SQLAlchemy |
-| Development & visualization | Git · Jupyter · Streamlit |
+**Languages**<br>![Python](https://img.shields.io/badge/Python-59674F?style=flat-square&labelColor=59674F) ![SQL](https://img.shields.io/badge/SQL-59674F?style=flat-square&labelColor=59674F) ![Java](https://img.shields.io/badge/Java-59674F?style=flat-square&labelColor=59674F)
+
+**Data science & AI**<br>![pandas](https://img.shields.io/badge/pandas-8C5E5B?style=flat-square&labelColor=8C5E5B) ![NumPy](https://img.shields.io/badge/NumPy-8C5E5B?style=flat-square&labelColor=8C5E5B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-8C5E5B?style=flat-square&labelColor=8C5E5B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-8C5E5B?style=flat-square&labelColor=8C5E5B)
+
+**Databases**<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6B6258?style=flat-square&labelColor=6B6258) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-6B6258?style=flat-square&labelColor=6B6258)
+
+**Development**<br>![Git](https://img.shields.io/badge/Git-59674F?style=flat-square&labelColor=59674F) ![Jupyter](https://img.shields.io/badge/Jupyter-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F)
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## What I'm up to
 
-- Technical Research Fellow — Douglass Project REVEAL
-- IBM SkillsBuild Ambassador
-- Rutgers IEEE ML/AI Fellow
+| Research | Ambassador | Fellowship |
+| :-- | :-- | :-- |
+| **Douglass Project REVEAL**<br>Technical Research Fellow | **IBM SkillsBuild**<br>Student Ambassador | **Rutgers IEEE**<br>ML/AI Fellow |
 
-I'm currently seeking Summer 2027 internship opportunities in AI, machine learning, and data science.
+Currently seeking **Summer 2027 internships** in AI, machine learning, and data science.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## Let's connect
 

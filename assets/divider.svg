@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" role="img" aria-label="Decorative divider">
+<title>Decorative divider</title>
+<path d="M40 20 H440 M560 20 H960" stroke="#D9CDBF" stroke-width="2" stroke-linecap="round"/>
+<g fill="#A5B49A" stroke="#77896D" stroke-width="1.2"><ellipse cx="478" cy="14" rx="15" ry="6" transform="rotate(-25 478 14)"/><ellipse cx="522" cy="14" rx="15" ry="6" transform="rotate(25 522 14)"/></g>
+<path d="M500 32 Q500 24 500 18" stroke="#77896D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="500" cy="14" r="5" fill="#D5B3B1"/>
+</svg>

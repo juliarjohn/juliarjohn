@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" role="img" aria-label="focus.fm: 89,740 unique tracks, 6 relational tables, 4 trained models">
+<title>focus.fm: 89,740 unique tracks, 6 relational tables, 4 trained models</title>
+<rect x="1.0" y="2" width="318.0" height="96" rx="10" fill="#E4EBDD" stroke="#C3D0B8" stroke-width="2"/>
+<text x="160.0" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3D3935">89,740</text>
+<text x="160.0" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#59674F">UNIQUE TRACKS</text>
+<rect x="341.0" y="2" width="318.0" height="96" rx="10" fill="#E4EBDD" stroke="#C3D0B8" stroke-width="2"/>
+<text x="500.0" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3D3935">6</text>
+<text x="500.0" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#59674F">RELATIONAL TABLES</text>
+<rect x="681.0" y="2" width="318.0" height="96" rx="10" fill="#E4EBDD" stroke="#C3D0B8" stroke-width="2"/>
+<text x="840.0" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3D3935">4</text>
+<text x="840.0" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#59674F">TRAINED MODELS</text>
+</svg>
