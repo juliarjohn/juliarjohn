@@ -20,7 +20,7 @@ A multi-agent social strategy game examining how personality, memory and access 
 
 [Repository](https://github.com/turanyavarri/agent-island) · [Live demo](https://agent-island.streamlit.app)
 
-<img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 83% blind personality identification accuracy (LLM judge), 532 project tests" width="100%">
+<img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 83% blind personality identification accuracy (LLM judge), 533 project tests" width="100%">
 
 I co-originated the game concept and led its design, combining my interests in psychology, artificial intelligence, and social behavior. My contributions include:
 
@@ -29,7 +29,7 @@ I co-originated the game concept and led its design, combining my interests in p
 - Seven psychological agent profiles with individually scoped full-history memory, strategic decisions, and human-detection mechanisms
 - Blind personality identification experiments: **67% → 83% (LLM judge)** and **53% → 72% (traditional ML)** accuracy, against 14.3% chance
 - A matched retrieval evaluation in which 8/8 host announcements referenced real earlier events with retrieval, compared with 0/8 without
-- Information-leak auditing, human playtesting, and contributions to a 532-test regression suite
+- Information-leak auditing, human playtesting, and contributions to a 533-test regression suite
 - Public release with an interactive simulated preview and two navigable recordings of complete live-AI games
 
 *Research results are from small-scale experiments conducted before later gameplay and prompt refinements. See the repository for methods and limitations.*
