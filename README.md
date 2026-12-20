@@ -22,7 +22,7 @@ A multi-agent social strategy game examining how personality, memory and access 
 
 <img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 83% blind personality identification accuracy (LLM judge), 533 project tests" width="100%">
 
-Co-created through Rutgers IEEE, Agent Island is a social strategy game exploring how personality, memory, relationships, and access to information shape autonomous AI behavior. I designed the psychological profiles and game mechanics, built the retrieval-powered host, and evaluated how distinctly the agents express their personalities.
+I led game design, created the seven psychological profiles, built Caesar, our retrieval-powered host, and evaluated how distinctly the agents expressed their personalities. I also led post-demo development, including the public interactive preview and two complete live-AI game replays.
 
 *Research results are from small-scale experiments conducted before later gameplay and prompt refinements. See the repository for methods and limitations.*
 
@@ -32,7 +32,7 @@ Co-created through Rutgers IEEE, Agent Island is a social strategy game explorin
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-### 🎧 focus.fm: Spotify Focus Music Predictor
+### 🎧 focus.fm: What makes a song good for studying?
 
 <p align="center"><img src="assets/focusfm-banner.svg" alt="focus.fm: Find your frequency." width="640"></p>
 
@@ -44,12 +44,9 @@ An end-to-end exploration of music, psychology, data engineering and machine lea
 
 <img src="assets/focusfm-stats.svg" alt="focus.fm: 89,740 unique tracks, 6 relational tables, 4 trained models" width="100%">
 
-- An ETL pipeline processing 114,000 records into 89,740 unique tracks across 114 genres
-- A cloud-hosted PostgreSQL database with six relational tables
-- Comparative machine learning experiments examining feature selection and model performance
-- An interactive application for music discovery and track analysis
+I built focus.fm from the ground up, processing 114,000 Spotify records, designing a cloud-hosted PostgreSQL database, and experimenting with four machine learning models to understand how different audio features contribute to focus classification. I brought everything together in an interactive application for music discovery and track analysis.
 
-> **My biggest takeaway:** understanding what a model's accuracy actually tells us is especially important when the labels are based on assumptions we make ourselves.
+> **My biggest takeaway:** I went into this project wanting to understand what makes music good for studying. I came out of it questioning what a model's accuracy actually tells us, especially when the labels are based on assumptions we make ourselves.
 
 ![Python](https://img.shields.io/badge/Python-59674F?style=flat-square&labelColor=59674F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-59674F?style=flat-square&labelColor=59674F) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-59674F?style=flat-square&labelColor=59674F) ![pandas](https://img.shields.io/badge/pandas-59674F?style=flat-square&labelColor=59674F) ![scikit-learn](https://img.shields.io/badge/scikit--learn-59674F?style=flat-square&labelColor=59674F) ![Streamlit](https://img.shields.io/badge/Streamlit-59674F?style=flat-square&labelColor=59674F) ![Neon](https://img.shields.io/badge/Neon-59674F?style=flat-square&labelColor=59674F)
 
