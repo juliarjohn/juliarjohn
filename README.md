@@ -10,7 +10,7 @@ I'm interested in how technology and human behavior intersect. I enjoy working w
 
 ## Things I've been building
 
-### 🌴 Agent Island: Multi-Agent AI Simulation
+### 🌴 Agent Island: What happens when AI agents get a little too human?
 
 <p align="center"><img src="assets/agent-island-banner.png" alt="Agent Island welcome screen: a pixel-art sunset with a palm tree over a teal sea" width="640"></p>
 
@@ -22,15 +22,7 @@ A multi-agent social strategy game examining how personality, memory and access 
 
 <img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 83% blind personality identification accuracy (LLM judge), 533 project tests" width="100%">
 
-I co-originated the game concept and led its design, combining my interests in psychology, artificial intelligence, and social behavior. My contributions include:
-
-- Game design, including rules, phases, voting systems, and social mechanics
-- An LLM-powered game host with episodic RAG, TF-IDF retrieval, cosine similarity, and code-validated evidence citations
-- Seven psychological agent profiles with individually scoped full-history memory, strategic decisions, and human-detection mechanisms
-- Blind personality identification experiments: **67% → 83% (LLM judge)** and **53% → 72% (traditional ML)** accuracy, against 14.3% chance
-- A matched retrieval evaluation in which 8/8 host announcements referenced real earlier events with retrieval, compared with 0/8 without
-- Information-leak auditing, human playtesting, and contributions to a 533-test regression suite
-- Public release with an interactive simulated preview and two navigable recordings of complete live-AI games
+Co-created through Rutgers IEEE, Agent Island is a social strategy game exploring how personality, memory, relationships, and access to information shape autonomous AI behavior. I designed the psychological profiles and game mechanics, built the retrieval-powered host, and evaluated how distinctly the agents express their personalities.
 
 *Research results are from small-scale experiments conducted before later gameplay and prompt refinements. See the repository for methods and limitations.*
 
