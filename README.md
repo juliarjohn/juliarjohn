@@ -16,20 +16,23 @@ I'm interested in how technology and human behavior intersect. I enjoy working w
 
 *Collaborative project · Rutgers IEEE*
 
-Exploring how personality, memory and access to information shape autonomous AI behavior in a social strategy game alongside a hidden human player.
+A multi-agent social strategy game examining how personality, memory and access to information shape AI behavior, with up to seven AI contestants and one hidden human player.
 
-[Repository](https://github.com/turanyavarri/agent-island) · [Interactive preview](https://agent-island.streamlit.app)
+[Repository](https://github.com/turanyavarri/agent-island) · [Live demo](https://agent-island.streamlit.app)
 
-<img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 190+ tests I authored, 433 project tests" width="100%">
+<img src="assets/agent-island-stats.svg" alt="Agent Island: 7 agent profiles, 83% blind personality identification accuracy (LLM judge), 532 project tests" width="100%">
 
 I co-originated the game concept and led its design, combining my interests in psychology, artificial intelligence, and social behavior. My contributions include:
 
 - Game design, including rules, phases, voting systems, and social mechanics
-- An LLM-powered game host with episodic RAG and code-validated evidence citations
-- Seven psychological agent profiles with information-scoped memory, voting, and human-detection mechanisms
-- Experimental evaluation of personality consistency and retrieval grounding
-- Information-leak auditing, human playtesting, and authoring 190+ automated tests
-- Development and deployment of a public interactive preview with simulated gameplay and recorded AI-generated games
+- An LLM-powered game host with episodic RAG, TF-IDF retrieval, cosine similarity, and code-validated evidence citations
+- Seven psychological agent profiles with individually scoped full-history memory, strategic decisions, and human-detection mechanisms
+- Blind personality identification experiments: **67% → 83% (LLM judge)** and **53% → 72% (traditional ML)** accuracy, against 14.3% chance
+- A matched retrieval evaluation in which 8/8 host announcements referenced real earlier events with retrieval, compared with 0/8 without
+- Information-leak auditing, human playtesting, and contributions to a 532-test regression suite
+- Public release with an interactive simulated preview and two navigable recordings of complete live-AI games
+
+*Research results are from small-scale experiments conducted before later gameplay and prompt refinements. See the repository for methods and limitations.*
 
 > **One of my favorite parts:** Getting to bring together two things I'm genuinely fascinated by: psychology and artificial intelligence. I loved exploring how the same situation could lead to completely different decisions depending on an agent's personality, motivations, relationships, and what it knew about the world around it.
 
